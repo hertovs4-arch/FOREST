@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: rgb(69, 110, 69);
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    
+}
+
+header {
+    background-color: rgb(69, 110, 69);
+    padding: 20px 0;
+    border-bottom: 1px solid rgb(69, 110, 69);
+}
+
+.site-title {
+    text-align: left;
+    font-size: 36px;
+    margin-bottom: 20px;
+    font-weight: normal;
+    color: white;
+    background-color: rgb(69, 110, 69);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    border-top: 1px solid rgb(0, 0, 0);
+    border-bottom: 1px solid rgb(0, 0, 0);
+    padding: 10px 0;
+    background-color: rgb(0, 0, 0);
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #ddd;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.main-content {
+    display: flex;
+    margin: 30px 0;
+}
+
+.content {
+    flex: 3;
+    background-color: #fff;
+    padding: 20px;
+    margin-right: 20px;
+}
+
+.sidebar {
+    flex: 1;
+    background-color: #fff;
+    padding: 20px;
+}
+
+.post {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.post:last-child {
+    border-bottom: none;
+}
+
+.post-header {
+    margin-bottom: 15px;
+}
+
+.post-title {
+    font-size: 24px;
+    margin-bottom: 5px;
+    color: rgb(69, 110, 69);
+}
+
+.post-meta {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.post-meta a {
+    color: #777;
+    text-decoration: none;
+}
+
+.post-content {
+    margin-bottom: 15px;
+}
+
+.post-content1 {
+    margin-bottom: 15px;
+    background-color: rgb(255, 255, 213);
+}
+
+.read-more {
+    color: #777;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.sidebar-section {
+    margin-bottom: 30px;
+}
+
+.sidebar-title {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #ddd;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 5px;
+    background-color: rgb(136, 136, 214);
+}
+
+.sidebar-list {
+    list-style: none;
+    background-color: rgb(255, 255, 213);
+}
+
+.sidebar-list li {
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px dashed #ddd;
+}
+
+.sidebar-list li:last-child {
+    border-bottom: none;
+}
+
+.sidebar-list a {
+    color: rgb(136, 136, 59);
+    text-decoration: none;
+}
+
+footer {
+    background-color: rgb(69, 110, 69);
+    padding: 20px 0;
+    text-align: center;
+    border-top: 1px solid rgb(69, 110, 69);
+    font-size: 12px;
+    color: black;
+}
+
+.photo {
+    display: block;
+    margin: 0 auto;
+    border:2px solid black;
+    height: 277px;
+}
+
